@@ -1,0 +1,26 @@
+{
+  "name": "Payment & Invoice Reconciliation",
+  "description": "Matches incoming payments to invoices and updates finance records automatically.",
+  "nodes": [
+    {
+      "name": "Payment Webhook",
+      "type": "Stripe"
+    },
+    {
+      "name": "Match Invoice",
+      "type": "Function"
+    },
+    {
+      "name": "Update CRM",
+      "type": "HubSpot"
+    },
+    {
+      "name": "Send Confirmation Email",
+      "type": "SMTP"
+    },
+    {
+      "name": "Finance Slack Alert",
+      "type": "Slack"
+    }
+  ]
+}
